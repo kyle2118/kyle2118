@@ -1,16 +1,20 @@
-## Hi there 👋
+<div align="center">
+  <img src="./profile.svg" alt="kyle@github — Senior Full-Stack Software Engineer" />
+</div>
 
-<!--
-**kyle2118/kyle2118** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  <a href="mailto:kyle.bak2017@gmail.com">Email</a> ·
+  <a href="https://www.linkedin.com/in/kyialbek/">LinkedIn</a> ·
+  <a href="https://github.com/kyle2118">GitHub</a>
+</p>
 
-Here are some ideas to get you started:
+<div align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=kyle2118&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&theme=github_dark" alt="GitHub statistics" />
+  <img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=kyle2118&hide_border=true&theme=github-dark-blue" alt="GitHub contribution streak" />
+</div>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<div align="center">
+
+*Always learning, building, and making things a little better.*
+
+</div>

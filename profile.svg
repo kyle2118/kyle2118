@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="971" height="683" viewBox="0 0 971 683" font-family="ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',Menlo,monospace" font-size="14px">
+<rect width="971" height="683" rx="12" fill="#161b22"/>
+<text x="28" y="42" fill="#8b949e" xml:space="preserve">##############################################</text>
+<text x="439.6" y="42" xml:space="preserve"><tspan fill="#e6edf3">kyle@github </tspan><tspan fill="#484f58">————————————————————————————————————————————————</tspan></text>
+<text x="28" y="61" fill="#8b949e" xml:space="preserve">#############+       ..++.  ...###############</text>
+<text x="439.6" y="61" xml:space="preserve"><tspan fill="#6e7681">. </tspan><tspan fill="#ffa657">OS</tspan><tspan fill="#e6edf3">: </tspan><tspan fill="#6e7681">........................... </tspan><tspan fill="#a5d6ff">Windows, Linux, macOS, iOS</tspan></text>
+<text x="28" y="80" fill="#8b949e" xml:space="preserve">##########+.                      .###########</text>
+<text x="439.6" y="80" xml:space="preserve"><tspan fill="#6e7681">. </tspan><tspan fill="#ffa657">Uptime</tspan><tspan fill="#e6edf3">: </tspan><tspan fill="#6e7681">...................... </tspan><tspan fill="#a5d6ff">30 years, 4 months, 12 days</tspan></text>
+<text x="28" y="99" fill="#8b949e" xml:space="preserve">########+                            .########</text>
+<text x="439.6" y="99" xml:space="preserve"><tspan fill="#6e7681">. </tspan><tspan fill="#ffa657">Kernel</tspan><tspan fill="#e6edf3">: </tspan><tspan fill="#6e7681">.............. </tspan><tspan fill="#a5d6ff">Senior Full-Stack Software Engineer</tspan></text>
+<text x="28" y="118" fill="#8b949e" xml:space="preserve">#######.                                +#####</text>
+<text x="439.6" y="118" xml:space="preserve"><tspan fill="#6e7681">. </tspan><tspan fill="#ffa657">Shell</tspan><tspan fill="#e6edf3">: </tspan><tspan fill="#6e7681">..................... </tspan><tspan fill="#a5d6ff">Cloud · Microsoft Azure (AKS)</tspan></text>
+<text x="28" y="137" fill="#8b949e" xml:space="preserve">######                                   .####</text>
+<text x="439.6" y="137" xml:space="preserve"><tspan fill="#6e7681">. </tspan><tspan fill="#ffa657">IDE</tspan><tspan fill="#e6edf3">: </tspan><tspan fill="#6e7681">....................... </tspan><tspan fill="#a5d6ff">IntelliJ IDEA, VS Code, Xcode</tspan></text>
+<text x="28" y="156" fill="#8b949e" xml:space="preserve">#####            ...........              +###</text>
+<text x="439.6" y="156" xml:space="preserve"><tspan fill="#6e7681">.</tspan></text>
+<text x="28" y="175" fill="#8b949e" xml:space="preserve">###+          ..+.++++++++++....          +###</text>
+<text x="439.6" y="175" xml:space="preserve"><tspan fill="#6e7681">. </tspan><tspan fill="#ffa657">Languages</tspan><tspan fill="#e6edf3">.</tspan><tspan fill="#ffa657">Programming</tspan><tspan fill="#e6edf3">: </tspan><tspan fill="#6e7681">... </tspan><tspan fill="#a5d6ff">Java, JavaScript, Python, Swift</tspan></text>
+<text x="28" y="194" fill="#8b949e" xml:space="preserve">##+        ..+++++++++++++++++...         .###</text>
+<text x="439.6" y="194" xml:space="preserve"><tspan fill="#6e7681">. </tspan><tspan fill="#ffa657">Languages</tspan><tspan fill="#e6edf3">.</tspan><tspan fill="#ffa657">Scripting</tspan><tspan fill="#e6edf3">: </tspan><tspan fill="#6e7681">.......................... </tspan><tspan fill="#a5d6ff">Bash, Rust</tspan></text>
+<text x="28" y="213" fill="#8b949e" xml:space="preserve">##       ..+++++++++#+++++++++.....        .+#</text>
+<text x="439.6" y="213" xml:space="preserve"><tspan fill="#6e7681">. </tspan><tspan fill="#ffa657">Languages</tspan><tspan fill="#e6edf3">.</tspan><tspan fill="#ffa657">Computer</tspan><tspan fill="#e6edf3">: </tspan><tspan fill="#6e7681">........... </tspan><tspan fill="#a5d6ff">HTML, CSS, JSON, XML, YAML</tspan></text>
+<text x="28" y="232" fill="#8b949e" xml:space="preserve">##.     .+.++++++#++++++++++++.......      +##</text>
+<text x="439.6" y="232" xml:space="preserve"><tspan fill="#6e7681">. </tspan><tspan fill="#ffa657">Languages</tspan><tspan fill="#e6edf3">.</tspan><tspan fill="#ffa657">Real</tspan><tspan fill="#e6edf3">: </tspan><tspan fill="#6e7681">................. </tspan><tspan fill="#a5d6ff">English, Kyrgyz, Russian</tspan></text>
+<text x="28" y="251" fill="#8b949e" xml:space="preserve">##    .+++.......++######+..  .  .....     +##</text>
+<text x="439.6" y="251" xml:space="preserve"><tspan fill="#6e7681">.</tspan></text>
+<text x="28" y="270" fill="#8b949e" xml:space="preserve">##    ++++++++++++++###+++++++........    .+##</text>
+<text x="439.6" y="270" xml:space="preserve"><tspan fill="#6e7681">. </tspan><tspan fill="#ffa657">Stack</tspan><tspan fill="#e6edf3">.</tspan><tspan fill="#ffa657">Backend</tspan><tspan fill="#e6edf3">: </tspan><tspan fill="#6e7681">................ </tspan><tspan fill="#a5d6ff">Java, Spring Boot, Node.js</tspan></text>
+<text x="28" y="289" fill="#8b949e" xml:space="preserve">#+    +++++++...++++##++.++...........    .++#</text>
+<text x="439.6" y="289" xml:space="preserve"><tspan fill="#6e7681">. </tspan><tspan fill="#ffa657">Stack</tspan><tspan fill="#e6edf3">.</tspan><tspan fill="#ffa657">Frontend</tspan><tspan fill="#e6edf3">: </tspan><tspan fill="#6e7681">........................ </tspan><tspan fill="#a5d6ff">React, JavaScript</tspan></text>
+<text x="28" y="308" fill="#8b949e" xml:space="preserve">##   .++#++........++++....+.......+...    ++#</text>
+<text x="439.6" y="308" xml:space="preserve"><tspan fill="#6e7681">. </tspan><tspan fill="#ffa657">Stack</tspan><tspan fill="#e6edf3">.</tspan><tspan fill="#ffa657">Mobile</tspan><tspan fill="#e6edf3">: </tspan><tspan fill="#6e7681">................... </tspan><tspan fill="#a5d6ff">Swift, SwiftUI, Firebase</tspan></text>
+<text x="28" y="327" fill="#8b949e" xml:space="preserve">###. .+++++++++++++++#++..+++++++++....   +++#</text>
+<text x="439.6" y="327" xml:space="preserve"><tspan fill="#6e7681">. </tspan><tspan fill="#ffa657">Stack</tspan><tspan fill="#e6edf3">.</tspan><tspan fill="#ffa657">Databases</tspan><tspan fill="#e6edf3">: </tspan><tspan fill="#6e7681">.......... </tspan><tspan fill="#a5d6ff">Oracle, MS SQL Server, MongoDB</tspan></text>
+<text x="28" y="346" fill="#8b949e" xml:space="preserve">###++.++++###+++##+++#++..+++++++++.......+++#</text>
+<text x="439.6" y="346" xml:space="preserve"><tspan fill="#6e7681">. </tspan><tspan fill="#ffa657">Stack</tspan><tspan fill="#e6edf3">.</tspan><tspan fill="#ffa657">Cache</tspan><tspan fill="#e6edf3">: </tspan><tspan fill="#6e7681">....................................... </tspan><tspan fill="#a5d6ff">Redis</tspan></text>
+<text x="28" y="365" fill="#8b949e" xml:space="preserve">####+++++########+++###+..+####++++.......+++#</text>
+<text x="439.6" y="365" xml:space="preserve"><tspan fill="#6e7681">.</tspan></text>
+<text x="28" y="384" fill="#8b949e" xml:space="preserve">###+.++++#######+++.+++....+###++++.......+++#</text>
+<text x="439.6" y="384" xml:space="preserve"><tspan fill="#484f58">— </tspan><tspan fill="#e6edf3">Projects </tspan><tspan fill="#484f58">—————————————————————————————————————————————————</tspan></text>
+<text x="28" y="403" fill="#8b949e" xml:space="preserve">###++++++#######++++++++..++++++++........+++#</text>
+<text x="439.6" y="403" xml:space="preserve"><tspan fill="#6e7681">. </tspan><tspan fill="#ffa657">Mongui</tspan><tspan fill="#e6edf3">: </tspan><tspan fill="#6e7681">............................... </tspan><tspan fill="#a5d6ff">MongoDB GUI client</tspan></text>
+<text x="28" y="422" fill="#8b949e" xml:space="preserve">####+++++####++.+++++++++....++++++......++++#</text>
+<text x="439.6" y="422" xml:space="preserve"><tspan fill="#6e7681">. </tspan><tspan fill="#ffa657">Kolibri</tspan><tspan fill="#e6edf3">: </tspan><tspan fill="#6e7681">............................ </tspan><tspan fill="#a5d6ff">lightweight dev tool</tspan></text>
+<text x="28" y="441" fill="#8b949e" xml:space="preserve">######+++#####+.....++....  .++++++....++++++#</text>
+<text x="439.6" y="441" xml:space="preserve"><tspan fill="#6e7681">. </tspan><tspan fill="#ffa657">Nyam</tspan><tspan fill="#e6edf3">: </tspan><tspan fill="#6e7681">.......................... </tspan><tspan fill="#a5d6ff">"Tinder for food" iOS app</tspan></text>
+<text x="28" y="460" fill="#8b949e" xml:space="preserve">#######++++#####+###++++++++++++++....++++++##</text>
+<text x="439.6" y="460" xml:space="preserve"><tspan fill="#6e7681">.</tspan></text>
+<text x="28" y="479" fill="#8b949e" xml:space="preserve">########.++########+++++++++++++++....+++++++#</text>
+<text x="439.6" y="479" xml:space="preserve"><tspan fill="#6e7681">. </tspan><tspan fill="#ffa657">Hobbies</tspan><tspan fill="#e6edf3">.</tspan><tspan fill="#ffa657">Software</tspan><tspan fill="#e6edf3">: </tspan><tspan fill="#6e7681">............ </tspan><tspan fill="#a5d6ff">Lightweight developer tools</tspan></text>
+<text x="28" y="498" fill="#8b949e" xml:space="preserve">########+.+++++++++++++++.+....... ..++++++++#</text>
+<text x="439.6" y="498" xml:space="preserve"><tspan fill="#6e7681">. </tspan><tspan fill="#ffa657">Hobbies</tspan><tspan fill="#e6edf3">.</tspan><tspan fill="#ffa657">AI</tspan><tspan fill="#e6edf3">: </tspan><tspan fill="#6e7681">................... </tspan><tspan fill="#a5d6ff">AI agents, MCP, automation</tspan></text>
+<text x="28" y="517" fill="#8b949e" xml:space="preserve">########++.+..........+..............++++++++#</text>
+<text x="439.6" y="517" xml:space="preserve"><tspan fill="#6e7681">. </tspan><tspan fill="#ffa657">Hobbies</tspan><tspan fill="#e6edf3">.</tspan><tspan fill="#ffa657">Hardware</tspan><tspan fill="#e6edf3">: </tspan><tspan fill="#6e7681">................ </tspan><tspan fill="#a5d6ff">Linux, macOS, tinkering</tspan></text>
+<text x="28" y="536" fill="#8b949e" xml:space="preserve">########++++...... .....      .......+++++++++</text>
+<text x="439.6" y="536" xml:space="preserve"><tspan fill="#6e7681">. </tspan><tspan fill="#ffa657">Hobbies</tspan><tspan fill="#e6edf3">.</tspan><tspan fill="#ffa657">Football(Soccer)</tspan><tspan fill="#e6edf3">: </tspan><tspan fill="#6e7681">............ </tspan><tspan fill="#a5d6ff">Huge fan since 2004</tspan></text>
+<text x="28" y="555" fill="#8b949e" xml:space="preserve">########++++++++.....................+++++++++</text>
+<text x="439.6" y="555" xml:space="preserve"><tspan fill="#6e7681">.</tspan></text>
+<text x="28" y="574" fill="#8b949e" xml:space="preserve">#######+++++++++++++++++..............++++++++</text>
+<text x="439.6" y="574" xml:space="preserve"><tspan fill="#484f58">— </tspan><tspan fill="#e6edf3">Contact </tspan><tspan fill="#484f58">——————————————————————————————————————————————————</tspan></text>
+<text x="28" y="593" fill="#8b949e" xml:space="preserve">######++++++++++++##+++++.............++++++++</text>
+<text x="439.6" y="593" xml:space="preserve"><tspan fill="#6e7681">. </tspan><tspan fill="#ffa657">Email</tspan><tspan fill="#e6edf3">: </tspan><tspan fill="#6e7681">............................ </tspan><tspan fill="#a5d6ff">kyle.bak2017@gmail.com</tspan></text>
+<text x="28" y="612" fill="#8b949e" xml:space="preserve">######++++++#++++++###+++....+++++.....###++++</text>
+<text x="439.6" y="612" xml:space="preserve"><tspan fill="#6e7681">. </tspan><tspan fill="#ffa657">LinkedIn</tspan><tspan fill="#e6edf3">: </tspan><tspan fill="#6e7681">....................................... </tspan><tspan fill="#a5d6ff">kyialbek</tspan></text>
+<text x="28" y="631" fill="#8b949e" xml:space="preserve">######+++++++###++++++++++++++++++.....#######</text>
+<text x="439.6" y="631" xml:space="preserve"><tspan fill="#6e7681">. </tspan><tspan fill="#ffa657">GitHub</tspan><tspan fill="#e6edf3">: </tspan><tspan fill="#6e7681">......................................... </tspan><tspan fill="#a5d6ff">kyle2118</tspan></text>
+<text x="28" y="650" fill="#8b949e" xml:space="preserve">########+++++#++++++++++++++++++++++.+########</text>
+</svg>
